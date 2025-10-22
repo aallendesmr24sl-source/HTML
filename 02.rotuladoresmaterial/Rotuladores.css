@@ -1,0 +1,94 @@
+
+        body{
+            background-color: rgb(77, 43, 4);
+            margin-left: 40px;
+            margin-right: 40px;
+            margin-top: 40px; 
+        }
+      
+        header{
+            background-color:#c1882d;
+            color: whitesmoke;
+           margin-inline-start: 20px;
+           margin-inline-end: 20px;
+           padding-block-end: 10px;
+           padding-block-start: 10px;
+           padding-left: 40px;
+           text-align: justify;
+           text-align: left;
+           font-weight: bold;
+           border-radius: 5px;
+        }
+
+        header h1{
+            margin-bottom: 0;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        header h3{
+            margin-top: 0;
+            color: rgb(199, 199, 199);
+        }
+
+        nav ul{
+            list-style: none;
+            justify-content: left;
+            display: flex;
+            gap: 60px;
+            background-color: rgb(212, 120, 28);
+            margin-inline-start: 20px;
+            margin-inline-end: 20px;
+            padding-block-end: 10px;
+            padding-block-start: 10px;
+            margin-top: 0;
+            margin-bottom: 0;
+            color: rgb(248, 243, 243);
+            border-radius: 5px;
+            font-weight: bold;
+        }
+     
+        div{
+            display: flex;
+        }
+      
+        article{
+            background-color: white;
+            margin-left: 20px;
+            float: left;
+            width: 85%;
+            padding: 30px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            border-radius: 5px;
+        } 
+        
+        article h2{
+            color: rgb(230, 151, 72);
+            text-decoration: underline;
+        }
+
+        aside{
+            
+            float: right;
+            background-color:#f7d590;
+            text-align: left;
+            box-sizing: border-box;
+            width: 15%;
+            margin-right: 20px;
+            padding: 30px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            list-style: georgian;
+             border-radius: 5px;
+        }
+
+        aside h2{
+            color: rgb(21, 117, 155);
+        }
+
+        footer{
+            text-align: center;
+            color: white;
+            padding: 10px;
+        }
+      
+
+      

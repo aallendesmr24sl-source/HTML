@@ -1,0 +1,90 @@
+body{
+    margin: 0;
+    background-color: rgb(163, 41, 163);
+}
+
+
+header.head{
+    background-color: black;
+    color: white;
+    display: flex;
+}
+
+header.head h2{
+    margin: 0;
+    color: gray;
+    padding-top: 10px;
+    padding-right: 400px;
+    padding-left: 20px;
+}
+
+header.head a{
+    color: white;
+    text-decoration: none;
+}
+
+nav.head ul{
+    display: flex;
+    list-style: none;
+    justify-content: end;
+    padding-left: 200px;
+    gap: 40px;
+}
+
+nav.head ul li a{
+    color: gray;
+}
+
+header.banner{
+    text-align: center;
+    padding-top: 50px;
+}
+
+header.banner p{
+    padding-bottom: 20px;
+    color: white;
+    font-size: 25px;
+}
+
+header.banner p a{
+    color: white;
+}
+
+span.negrita{
+    font-weight: bold;
+}
+
+button.banner{
+    background-color: rgb(243, 86, 230);
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+div.primero{
+    margin-left: 10%;
+    padding-top: 70px;
+}
+
+section.arriba{
+    display: flex;
+    flex-direction: row;
+}
+
+section.primero{
+    padding-right: 50px;
+}
+
+
+section.primero p{
+    background-color: white;
+    margin: 0;
+}
+
+
+section.abajo{
+    display: flex;
+}

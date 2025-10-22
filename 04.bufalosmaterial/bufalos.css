@@ -1,0 +1,223 @@
+*{
+    margin: 0;
+}
+
+header.head{
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    padding-left: 30%;
+
+}
+
+nav.header ul{
+    list-style: none;
+    justify-content: space-between;
+    flex-direction: row;
+    display: flex;
+    text-align: center;
+    gap: 60px;
+
+}
+
+nav.header ul li a{
+    text-decoration: none;
+    color: gray;
+    text-align: center;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+nav.header ul li{
+    padding-top: 20px;
+    padding-bottom:20px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+nav.header ul li:hover{
+    background-color: aqua;
+    color: white;
+}
+
+div.banner{
+    display: flex;
+    padding-left:10% ;
+}
+
+div.banner h1{
+    padding-top: 30px;
+    padding-bottom: 6px;
+}
+
+div.banner p{
+    padding-bottom: 6px;
+}
+
+div.banner img{
+    width: 1400px;
+}
+
+div.info{
+    display: flex;
+    ;
+}
+
+div.left{
+    width: 40%;
+    padding-left: 10%;
+    padding-right: 40px;
+    border-right: 1px solid black
+}
+
+section.primero{
+    padding-top: 20px;
+}
+
+section.primero h3{
+    padding-bottom: 10px;
+}
+
+section.primero p{
+    padding-bottom: 50px;
+}
+
+section.segundo h3{
+    padding-bottom: 10px;
+} 
+
+nav.primero ul{
+    list-style: none;
+    text-align: left;
+    padding-left: 0;
+}
+
+nav.primero ul li{
+    padding: 6px;
+    border-bottom: 1px solid black;
+}
+
+nav.primero{
+    padding-bottom: 50px;
+}
+
+section.tercero h3{
+    padding-bottom: 10px;
+}
+
+nav.segundo ul{
+    list-style: none;
+    padding-left: 0;
+}
+
+nav.segundo ul li{
+    padding: 6px;
+    border-bottom: 0.5px solid black;
+}
+
+nav.segundo{
+    padding-bottom: 50px;
+}
+
+section.cuarto h3{
+    padding-bottom: 10px;
+}
+
+nav.tercero ul{
+    list-style: none;
+    padding-left: 0;
+}
+
+nav.tercero ul li{
+    padding: 6px;
+    border-bottom: 1px solid black;
+}
+
+nav.tercero{
+    padding-bottom: 100px;
+}
+
+div.right{
+    margin-right: 17%;
+    padding-top: 20px;
+    padding-left: 30px;
+}
+
+aside.primero{
+    border-bottom:1px solid black; 
+}
+
+aside.primero h2{
+    padding-bottom: 10px;
+}
+
+header.primero{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+
+aside.primero p{
+    padding-bottom: 10px;
+}
+
+aside.segundo{
+    border-bottom: 1px solid black;
+}
+
+aside.segundo h2{
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+
+header.segundo{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+
+aside.segundo p{
+    padding-bottom: 10px;
+}
+
+aside.tercero{
+    border-bottom: 1px solid black;
+}
+
+aside.tercero h2{
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+
+header.tercero{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+
+aside.tercero p{
+    padding-bottom: 10px;
+}
+
+aside.cuarto{
+    border-bottom: 1px solid black;
+}
+
+aside.cuarto h2{
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+
+header.cuarto{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+
+aside.cuarto p{
+    padding-bottom: 10px;
+}
+
+footer{
+    padding-top: 20px;
+}
